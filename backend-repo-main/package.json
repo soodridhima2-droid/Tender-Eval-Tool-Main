@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "camelot": "^0.0.4",
+    "fastapi": "^0.0.8"
+  }
+}
